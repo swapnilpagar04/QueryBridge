@@ -1,0 +1,349 @@
+@import "tailwindcss";
+
+:root {
+  --bg-base: #07080d;
+  --bg-elevated: #0f1118;
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --accent: #6366f1;
+  --accent-muted: rgba(99, 102, 241, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background:
+    radial-gradient(ellipse 120% 80% at 50% -30%, rgba(99, 102, 241, 0.18), transparent 55%),
+    radial-gradient(ellipse 80% 50% at 100% 50%, rgba(139, 92, 246, 0.08), transparent 45%),
+    var(--bg-base);
+  color: #f4f4f5;
+  -webkit-font-smoothing: antialiased;
+}
+
+code,
+.font-mono-ui {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.glass-header {
+  background: rgba(15, 17, 24, 0.75);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #fafafa 0%, #a5b4fc 55%, #818cf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.panel {
+  background: linear-gradient(145deg, rgba(20, 22, 32, 0.95) 0%, rgba(12, 14, 22, 0.98) 100%);
+  border: 1px solid var(--border-subtle);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.03) inset,
+    0 24px 48px -12px rgba(0, 0, 0, 0.45);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.35);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.55);
+}
+
+/* AWSA clone styles (scoped) */
+.awsa-page {
+  min-height: 100vh;
+  background: #000;
+  color: #f5f5f5;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.awsa-container {
+  margin: 0 auto;
+  width: min(1180px, calc(100% - 64px));
+}
+
+.awsa-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(10px);
+}
+
+.awsa-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 0;
+}
+
+.awsa-logo {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  font-size: 28px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.awsa-header-link {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.awsa-section {
+  padding: 56px 0;
+}
+
+.awsa-section-tight {
+  padding-top: 28px;
+}
+
+.awsa-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.awsa-title-row {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 42px;
+}
+
+.awsa-h1 {
+  margin: 0;
+  font-size: clamp(56px, 7vw, 90px);
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+}
+
+.awsa-h2 {
+  margin: 0 0 14px;
+  font-size: 28px;
+  letter-spacing: -0.01em;
+}
+
+.awsa-h3 {
+  margin: 20px 0 8px;
+  font-size: 16px;
+  letter-spacing: 0.01em;
+}
+
+.awsa-lead {
+  margin: 18px 0 0;
+  max-width: 44ch;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.6;
+}
+
+.awsa-muted {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+}
+
+.awsa-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.awsa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #0f766e;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.awsa-btn-ghost {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.awsa-card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.awsa-card-grid-large .awsa-card {
+  height: 220px;
+}
+
+.awsa-card {
+  height: 160px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.awsa-card-outline {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.awsa-card-label {
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.awsa-card-white .awsa-card-label {
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.awsa-card-black {
+  background: #000;
+}
+.awsa-card-white {
+  background: #f2f2f2;
+}
+.awsa-card-green {
+  background: #0f766e;
+}
+.awsa-card-grey {
+  background: #d7d7d7;
+}
+
+.awsa-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.awsa-metric {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 16px 16px 14px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.awsa-metric-value {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.awsa-metric-label {
+  margin-top: 6px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.64);
+}
+
+.awsa-links {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+  max-width: 640px;
+}
+
+.awsa-link-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.02);
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.awsa-link-meta {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.awsa-prose {
+  max-width: 860px;
+  font-size: 14px;
+  line-height: 1.85;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.awsa-prose code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.92em;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.awsa-demo-row {
+  margin-top: 18px;
+}
+
+.awsa-demo-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.awsa-demo-title {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.awsa-demo-metric {
+  font-size: 48px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.awsa-demo-head {
+  margin: 12px 0 8px;
+  font-size: 20px;
+  letter-spacing: -0.01em;
+}
+
+.awsa-list {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+@media (max-width: 900px) {
+  .awsa-container {
+    width: min(1180px, calc(100% - 40px));
+  }
+  .awsa-hero,
+  .awsa-title-row {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .awsa-header-inner {
+    padding: 22px 0;
+  }
+}

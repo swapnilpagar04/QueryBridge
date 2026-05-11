@@ -1,0 +1,8 @@
+torch
+torchvision
+flask
+flask-cors
+nltk
+transformers
+sentencepiece
+accelerate
